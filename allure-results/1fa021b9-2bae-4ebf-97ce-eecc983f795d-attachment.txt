@@ -1,0 +1,12 @@
+{
+  accessToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTMsInVzZXJuYW1lIjoibm9haGgiLCJlbWFpbCI6Im5vYWguaGVybmFuZGV6QHguZHVtbXlqc29uLmNvbSIsImZpcnN0TmFtZSI6Ik5vYWgiLCJsYXN0TmFtZSI6Ikhlcm5hbmRleiIsImdlbmRlciI6Im1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL25vYWhoLzEyOCIsImlhdCI6MTc5NjYyMTUwMSwiZXhwIjoxNzk2NjI1MTAxfQ.Je2Z1k44t4-Y5r4wuIDLb4heLT4cVn0BelNLqwhf-Dc',
+  refreshToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTMsInVzZXJuYW1lIjoibm9haGgiLCJlbWFpbCI6Im5vYWguaGVybmFuZGV6QHguZHVtbXlqc29uLmNvbSIsImZpcnN0TmFtZSI6Ik5vYWgiLCJsYXN0TmFtZSI6Ikhlcm5hbmRleiIsImdlbmRlciI6Im1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL25vYWhoLzEyOCIsImlhdCI6MTc5NjYyMTUwMSwiZXhwIjoxNzk5MjEzNTAxfQ.u2MfG-eEziIBtP9EcajA5sZBIgnR-rVesmJXZ5wv36g',
+  id: 13,
+  username: 'noahh',
+  email: 'noah.hernandez@x.dummyjson.com',
+  firstName: 'Noah',
+  lastName: 'Hernandez',
+  gender: 'male',
+  image: 'https://dummyjson.com/icon/noahh/128'
+}
+-----------------++++++++====-------------

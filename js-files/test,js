@@ -1,0 +1,35 @@
+//encaps
+
+class UserOne { //PascalCase
+
+
+constructor(user){  //Special Function
+    this.user = user  //Global
+
+
+}
+ login(){   //camelCase
+    console.log('Hi ${ this.user } welcome!')
+}
+    
+search(prodName){  //local
+
+console.log("your choosed Product is :", prodName)
+
+}
+
+
+}
+
+let p1 = new UserOne("Harish") // object
+
+// abstract
+
+p1.login()
+p1.search("Vivo x300 fe")
+
+let p2 = new UserOne("Gokul")   //object
+
+p2.login()
+
+p2.search("Vivo x500")

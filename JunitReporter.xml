@@ -1,0 +1,85 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="1" time="36.013447">
+<testsuite name="day6-Dialog.spec.js" timestamp="2026-12-01T04:39:44.954Z" hostname="chromium" tests="1" failures="0" skipped="0" time="23.388" errors="1">
+<testcase name="Handling Simple Alert" classname="day6-Dialog.spec.js" time="23.388">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\day6-Dialog-Handling-Simple-Alert-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\day6-Dialog-Handling-Simple-Alert-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\day6-Dialog-Handling-Simple-Alert-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\trace.zip]]
+]]>
+</system-out>
+<error message="locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded." type="TimeoutError">
+<![CDATA[  [chromium] › day6-Dialog.spec.js:5:5 › Handling Simple Alert ─────────────────────────────────────
+
+    TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for locator('[id="ConfirmBtn"]')
+
+
+      10 |
+      11 | // scroll
+    > 12 | await page.locator('[id="ConfirmBtn"]').scrollIntoViewIfNeeded()
+         |                                         ^
+      13 | await page.waitForTimeout(2000)
+      14 |
+      15 | //simple
+        at C:\Users\everg\OneDrive\Documents\javascript practice exercise\tests\day6-Dialog.spec.js:12:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\day6-Dialog-Handling-Simple-Alert-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\day6-Dialog-Handling-Simple-Alert-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\day6-Dialog-Handling-Simple-Alert-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.
+    Call log:
+      - waiting for locator('[id="ConfirmBtn"]')
+
+
+      10 |
+      11 | // scroll
+    > 12 | await page.locator('[id="ConfirmBtn"]').scrollIntoViewIfNeeded()
+         |                                         ^
+      13 | await page.waitForTimeout(2000)
+      14 |
+      15 | //simple
+        at C:\Users\everg\OneDrive\Documents\javascript practice exercise\tests\day6-Dialog.spec.js:12:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\day6-Dialog-Handling-Simple-Alert-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>

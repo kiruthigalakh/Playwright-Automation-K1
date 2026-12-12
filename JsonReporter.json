@@ -1,0 +1,316 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "day6-Dialog.spec.js",
+      "--headed",
+      "--project=chromium"
+    ],
+    "configFile": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\playwright.config.js",
+    "rootDir": "C:/Users/everg/OneDrive/Documents/javascript practice exercise/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 36000,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/everg/OneDrive/Documents/javascript practice exercise/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/everg/OneDrive/Documents/javascript practice exercise/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      },
+      {
+        "outputDir": "C:/Users/everg/OneDrive/Documents/javascript practice exercise/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/everg/OneDrive/Documents/javascript practice exercise/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      },
+      {
+        "outputDir": "C:/Users/everg/OneDrive/Documents/javascript practice exercise/test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/everg/OneDrive/Documents/javascript practice exercise/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\test-results",
+        "repeatEach": 1,
+        "retries": 2,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests",
+        "snapshotDir": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "trace": "on-first-retry",
+          "screenshot": "on",
+          "video": "on",
+          "actionTimeout": 5000,
+          "headless": false,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "baseURL": "https://www.demoblaze.com/"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "JsonReporter.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "JunitReporter.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 10,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "day6-Dialog.spec.js",
+      "file": "day6-Dialog.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Handling Simple Alert",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13570,
+                  "error": {
+                    "message": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[id=\"ConfirmBtn\"]')\u001b[22m\n",
+                    "stack": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[id=\"ConfirmBtn\"]')\u001b[22m\n\n    at C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js:12:41",
+                    "location": {
+                      "file": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js",
+                      "column": 41,
+                      "line": 12
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 10 |\u001b[39m\n \u001b[90m 11 |\u001b[39m \u001b[90m// scroll\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[id=\"ConfirmBtn\"]'\u001b[39m)\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m2000\u001b[39m)\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m//simple\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js",
+                        "column": 41,
+                        "line": 12
+                      },
+                      "message": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[id=\"ConfirmBtn\"]')\u001b[22m\n\n\n\u001b[0m \u001b[90m 10 |\u001b[39m\n \u001b[90m 11 |\u001b[39m \u001b[90m// scroll\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[id=\"ConfirmBtn\"]'\u001b[39m)\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m2000\u001b[39m)\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m//simple\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js:12:41\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-01T04:39:45.435Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\test-results\\day6-Dialog-Handling-Simple-Alert-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\test-results\\day6-Dialog-Handling-Simple-Alert-chromium\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\test-results\\day6-Dialog-Handling-Simple-Alert-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js",
+                    "column": 41,
+                    "line": 12
+                  }
+                },
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 9818,
+                  "error": {
+                    "message": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[id=\"ConfirmBtn\"]')\u001b[22m\n",
+                    "stack": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[id=\"ConfirmBtn\"]')\u001b[22m\n\n    at C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js:12:41",
+                    "location": {
+                      "file": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js",
+                      "column": 41,
+                      "line": 12
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 10 |\u001b[39m\n \u001b[90m 11 |\u001b[39m \u001b[90m// scroll\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[id=\"ConfirmBtn\"]'\u001b[39m)\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m2000\u001b[39m)\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m//simple\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js",
+                        "column": 41,
+                        "line": 12
+                      },
+                      "message": "TimeoutError: locator.scrollIntoViewIfNeeded: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[id=\"ConfirmBtn\"]')\u001b[22m\n\n\n\u001b[0m \u001b[90m 10 |\u001b[39m\n \u001b[90m 11 |\u001b[39m \u001b[90m// scroll\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[id=\"ConfirmBtn\"]'\u001b[39m)\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\n \u001b[90m    |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m2000\u001b[39m)\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m//simple\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js:12:41\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-12-01T04:40:07.871Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\test-results\\day6-Dialog-Handling-Simple-Alert-chromium-retry1\\test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\test-results\\day6-Dialog-Handling-Simple-Alert-chromium-retry1\\video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\test-results\\day6-Dialog-Handling-Simple-Alert-chromium-retry1\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\test-results\\day6-Dialog-Handling-Simple-Alert-chromium-retry1\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\everg\\OneDrive\\Documents\\javascript practice exercise\\tests\\day6-Dialog.spec.js",
+                    "column": 41,
+                    "line": 12
+                  }
+                },
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 2,
+                  "startTime": "2026-12-01T04:40:19.004Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6699a0e5f440d24a70eb-dfcaf9aa98a9ed449f73",
+          "file": "day6-Dialog.spec.js",
+          "line": 5,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "message": "\u001b[31mTimed out waiting 36s for the test suite to run\u001b[39m"
+    },
+    {
+      "message": "\u001b[31mTimed out waiting 36s for the teardown for test suite to run\u001b[39m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-12-01T04:39:44.917Z",
+    "duration": 36013.447,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
